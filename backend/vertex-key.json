@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "smartfit-475815",
+  "private_key_id": "f1637aea39c72ac9f939532af8a00fb1c472150f",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDFagySEiqlWXDV\nPVn7Fq7lxWx8WBwqlJaTr/TwqUd2udeZzQRBmm1HZt4q3lL92ezviYKfpdN8j7rL\n8Nva0HWsiPiEmeKxm92wEA20z7ozWMUR0MZpPyQJS6J6GK7IunZ6EeYKTS14vg3a\n9kr8WN4CObdoix7p8pTQDtez40K2QGIzcLruDhJtYKrzem2CyfDxg6Kn2qP/Lb4u\nQG7EwBD1suTPz3ymas1pqvHKEyxJXQu+nX9EXBOX112hqlGBCCjEbC1PS7My7zJa\nP22AlBYNqRwTIrIOftYdM5BOBUnP8+YMeIbOAVp7VmUb+OEA+mY8JxuM3xpJjirA\nYourJ/0pAgMBAAECggEAXoZMxpRUPx/4WuIpd4SA8hv5ugAmXG0RPF4AFku3oC2U\nAlycMR1UPeAPeM9DRbFXNcrN9Mtd3EKl2ojVfIxcC+T5ueRFG23aVDcbmPvt2DAl\nDEa++h31j03b2kJ/TjWaDREM6NnTcADweWt8tB+JDd+85h3XC4XPo1+4ALZMdx68\nAO3+gpZAV+hbROPMFM47ytkQ/CADV3nH+2U+z/NYHZQ1qabOc9h/82lTkwEneTzl\ntKj+Cd3zgT0RoEEHwWRLqEtm6v+hD6I6CT8Yz9GANpWyk85UBqhUU36x6DM8fuqF\nGz5vWLxudFSSnoP7bkogRkb2+4ZQ6uQC8HQ3j7MkkQKBgQD+Dx1UUZ2fkO00sgTz\n7HS/S84MY1OyIlz+xanzktJIF/k+5xIkIog8lCaxcG40I/wsh7BipDKTsJZVE0Os\niQNTdro6b7LmZJqb0L25dzPithoSUmuWln82Gu7sqN+quDlIQfQZs7xXvvg5E5DM\nAeKc7+uV0b1g7RU2C50lBUL8NwKBgQDG7CY+C2H3+6yj7kEXnsxcri/LzrdwzmH/\njc+q5MTD7l1vfvmEzuHqLo9Bt9CtIzi+LZJGNVtZuu9MhLhbAR9z29lPRLQUgUqf\nH6vINlL79uLtFuO/5QUdlEXVz1TE9g9+H5fi8cZWwfS2kG3f6vqPPeFqGpIKaO4w\nSfCjeafhnwKBgFkqQtfqAREUkzvQUs6tKVhOKZXNcn1tdAfypbAX0nd8+nwqKwLF\nn9zq/h1+YR8plgKm6K/mAt40tr5LEZBHUgSEAd4qf7Y+jsiq3Ttva6Vg1guiI6Jp\nVWJO15X1uvI2z9vdUeeHXk3Jd2LIzCPdcYQ07BDb2MRg0PXz44Yvr4/HAoGAJ/o/\nuUpqVv8ydAOm+0tDwQCUxH336ejgUw66BJtTXBkkmArJtMIrLvhKfCen/ZPNjJL2\nCbwhbsgd3Z/yuP9hxdQSOVcSZeiSCabAzEz2ooK8mm92OBOb0pUA7/ZqD+dvt6Y7\nzTVP6hGyz5n5Kv47etwx2DQc05DBBd1mSkRh0/sCgYEA5i7EHCw0XNpIIP1gL4IP\nxN7kFHj5Ybt2yGhEEPIGOFVHFTRAkfmFXekCbSrAGTPMCAHbCamWWzcLZ1Dd8iCC\n3tnffsoQ88t08qtTmGEuwioX8GWcPdFCZHIk766h58vEMSzriK6cAO+BVHLmI9J2\nfzipUqqGJPt93BNPhkK+LBc=\n-----END PRIVATE KEY-----\n",
+  "client_email": "vertex-tryon-service@smartfit-475815.iam.gserviceaccount.com",
+  "client_id": "113402687834133664980",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/vertex-tryon-service%40smartfit-475815.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
